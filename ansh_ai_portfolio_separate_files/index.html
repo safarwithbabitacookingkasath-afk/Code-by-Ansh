@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ansh — AI Portfolio</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="text-[#1d1d1f]">
+  <header class="sticky top-0 z-40 bg-[#fbfbfd]/85 backdrop-blur-md hairline-b">
+    <div class="max-w-[1280px] mx-auto px-5 sm:px-10 h-16 flex items-center justify-between gap-4">
+      <a href="./index.html" class="text-sm font-medium tracking-tight text-[#1d1d1f] flex items-center gap-1.5">
+        <span class="text-[#86868b]">©</span>
+        <span>Built by Ansh</span>
+      </a>
+      <nav class="flex items-center gap-6 text-sm">
+        <span class="font-medium text-[#1d1d1f]">All Work <span class="text-[11px] text-[#86868b] align-top">7</span></span>
+        <a href="./work/ira.html" class="text-[#6e6e73] hover:text-[#1d1d1f] transition-colors">Featured Case →</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-[1280px] mx-auto px-5 sm:px-10 pt-16 sm:pt-24 pb-24">
+    <p class="text-xs uppercase tracking-[0.16em] text-[#86868b] mb-4">Selected AI Work (2026)</p>
+    <h1 class="display-title text-[#1d1d1f] max-w-4xl mb-12">Building autonomous AI systems &amp; workflows</h1>
+
+    <div class="flex flex-wrap items-center gap-2.5 mb-12">
+      <button type="button" data-filter="all" class="filter-btn px-5 py-2.5 rounded-full text-sm bg-[#1d1d1f] text-white font-medium">All (7)</button>
+      <button type="button" data-filter="custom" class="filter-btn px-5 py-2.5 rounded-full text-sm bg-white border border-black/10 text-[#6e6e73] hover:text-[#1d1d1f]">Custom AI Systems (3)</button>
+      <button type="button" data-filter="opal" class="filter-btn px-5 py-2.5 rounded-full text-sm bg-white border border-black/10 text-[#6e6e73] hover:text-[#1d1d1f]">Opal AI Apps (4)</button>
+    </div>
+
+    <div class="hairline-t">
+      <div class="hidden md:grid grid-cols-12 gap-4 px-4 py-3.5 text-[11px] uppercase tracking-[0.14em] text-[#86868b] hairline-b">
+        <div class="col-span-5">AI Project</div>
+        <div class="col-span-4">Role / Services</div>
+        <div class="col-span-2">Category</div>
+        <div class="col-span-1 text-right">Year</div>
+      </div>
+      
+        <a href="./work/ira.html" data-category="custom" class="project-item work-row w-full text-left py-7 sm:py-9 px-2 sm:px-4 hairline-b grid grid-cols-1 md:grid-cols-12 gap-4 items-center group">
+          <div class="md:col-span-5 flex items-center gap-4">
+            <div class="w-16 h-10 rounded-lg overflow-hidden bg-[#f5f5f7] border border-black/5 shrink-0 hidden sm:block">
+              <img src="./images/ira.jpg" alt="IRA" class="w-full h-full object-cover" />
+            </div>
+            <div>
+              <span class="text-[11px] text-[#86868b] tracking-widest block mb-0.5">01</span>
+              <span class="row-title text-2xl sm:text-3xl font-normal tracking-tight text-[#1d1d1f] inline-block">IRA</span>
+            </div>
+          </div>
+          <div class="md:col-span-4 text-sm text-[#6e6e73]">AI Architecture & Bot Engineering</div>
+          <div class="md:col-span-2 text-xs uppercase tracking-[0.12em] text-[#86868b]">Custom AI System</div>
+          <div class="md:col-span-1 text-sm text-[#1d1d1f] md:text-right flex items-center md:justify-end gap-1">
+            <span>2026</span>
+            <span class="opacity-40 group-hover:opacity-100 transition-opacity">→</span>
+          </div>
+        </a>
+
+        <a href="./work/unscroll.html" data-category="custom" class="project-item work-row w-full text-left py-7 sm:py-9 px-2 sm:px-4 hairline-b grid grid-cols-1 md:grid-cols-12 gap-4 items-center group">
+          <div class="md:col-span-5 flex items-center gap-4">
+            <div class="w-16 h-10 rounded-lg overflow-hidden bg-[#f5f5f7] border border-black/5 shrink-0 hidden sm:block">
+              <img src="./images/unscroll.jpg" alt="Unscroll" class="w-full h-full object-cover" />
+            </div>
+            <div>
+              <span class="text-[11px] text-[#86868b] tracking-widest block mb-0.5">02</span>
+              <span class="row-title text-2xl sm:text-3xl font-normal tracking-tight text-[#1d1d1f] inline-block">Unscroll</span>
+            </div>
+          </div>
+          <div class="md:col-span-4 text-sm text-[#6e6e73]">Autonomous AI & Product Systems</div>
+          <div class="md:col-span-2 text-xs uppercase tracking-[0.12em] text-[#86868b]">Custom AI System</div>
+          <div class="md:col-span-1 text-sm text-[#1d1d1f] md:text-right flex items-center md:justify-end gap-1">
+            <span>2026</span>
+            <span class="opacity-40 group-hover:opacity-100 transition-opacity">→</span>
+          </div>
+        </a>
+
+        <a href="./work/antigravity-ai.html" data-category="custom" class="project-item work-row w-full text-left py-7 sm:py-9 px-2 sm:px-4 hairline-b grid grid-cols-1 md:grid-cols-12 gap-4 items-center group">
+          <div class="md:col-span-5 flex items-center gap-4">
+            <div class="w-16 h-10 rounded-lg overflow-hidden bg-[#f5f5f7] border border-black/5 shrink-0 hidden sm:block">
+              <img src="./images/antigravity-ai.jpg" alt="Antigravity AI" class="w-full h-full object-cover" />
+            </div>
+            <div>
+              <span class="text-[11px] text-[#86868b] tracking-widest block mb-0.5">03</span>
+              <span class="row-title text-2xl sm:text-3xl font-normal tracking-tight text-[#1d1d1f] inline-block">Antigravity AI</span>
+            </div>
+          </div>
+          <div class="md:col-span-4 text-sm text-[#6e6e73]">Custom AI Agent & Persona Design</div>
+          <div class="md:col-span-2 text-xs uppercase tracking-[0.12em] text-[#86868b]">Custom AI System</div>
+          <div class="md:col-span-1 text-sm text-[#1d1d1f] md:text-right flex items-center md:justify-end gap-1">
+            <span>2026</span>
+            <span class="opacity-40 group-hover:opacity-100 transition-opacity">→</span>
+          </div>
+        </a>
+
+        <a href="./work/strategist-ai.html" data-category="opal" class="project-item work-row w-full text-left py-7 sm:py-9 px-2 sm:px-4 hairline-b grid grid-cols-1 md:grid-cols-12 gap-4 items-center group">
+          <div class="md:col-span-5 flex items-center gap-4">
+            <div class="w-16 h-10 rounded-lg overflow-hidden bg-[#f5f5f7] border border-black/5 shrink-0 hidden sm:block">
+              <img src="./images/strategist-ai.jpg" alt="Strategist AI" class="w-full h-full object-cover" />
+            </div>
+            <div>
+              <span class="text-[11px] text-[#86868b] tracking-widest block mb-0.5">04</span>
+              <span class="row-title text-2xl sm:text-3xl font-normal tracking-tight text-[#1d1d1f] inline-block">Strategist AI</span>
+            </div>
+          </div>
+          <div class="md:col-span-4 text-sm text-[#6e6e73]">AI Workflow & Consulting Engine</div>
+          <div class="md:col-span-2 text-xs uppercase tracking-[0.12em] text-[#86868b]">Google Labs Opal App</div>
+          <div class="md:col-span-1 text-sm text-[#1d1d1f] md:text-right flex items-center md:justify-end gap-1">
+            <span>2026</span>
+            <span class="opacity-40 group-hover:opacity-100 transition-opacity">→</span>
+          </div>
+        </a>
+
+        <a href="./work/cognitive-mirror.html" data-category="opal" class="project-item work-row w-full text-left py-7 sm:py-9 px-2 sm:px-4 hairline-b grid grid-cols-1 md:grid-cols-12 gap-4 items-center group">
+          <div class="md:col-span-5 flex items-center gap-4">
+            <div class="w-16 h-10 rounded-lg overflow-hidden bg-[#f5f5f7] border border-black/5 shrink-0 hidden sm:block">
+              <img src="./images/cognitive-mirror.jpg" alt="Cognitive Mirror" class="w-full h-full object-cover" />
+            </div>
+            <div>
+              <span class="text-[11px] text-[#86868b] tracking-widest block mb-0.5">05</span>
+              <span class="row-title text-2xl sm:text-3xl font-normal tracking-tight text-[#1d1d1f] inline-block">Cognitive Mirror</span>
+            </div>
+          </div>
+          <div class="md:col-span-4 text-sm text-[#6e6e73]">Cognitive AI & Advisory Framework</div>
+          <div class="md:col-span-2 text-xs uppercase tracking-[0.12em] text-[#86868b]">Google Labs Opal App</div>
+          <div class="md:col-span-1 text-sm text-[#1d1d1f] md:text-right flex items-center md:justify-end gap-1">
+            <span>2026</span>
+            <span class="opacity-40 group-hover:opacity-100 transition-opacity">→</span>
+          </div>
+        </a>
+
+        <a href="./work/product-analyst.html" data-category="opal" class="project-item work-row w-full text-left py-7 sm:py-9 px-2 sm:px-4 hairline-b grid grid-cols-1 md:grid-cols-12 gap-4 items-center group">
+          <div class="md:col-span-5 flex items-center gap-4">
+            <div class="w-16 h-10 rounded-lg overflow-hidden bg-[#f5f5f7] border border-black/5 shrink-0 hidden sm:block">
+              <img src="./images/product-analyst.jpg" alt="Product Analyst" class="w-full h-full object-cover" />
+            </div>
+            <div>
+              <span class="text-[11px] text-[#86868b] tracking-widest block mb-0.5">06</span>
+              <span class="row-title text-2xl sm:text-3xl font-normal tracking-tight text-[#1d1d1f] inline-block">Product Analyst</span>
+            </div>
+          </div>
+          <div class="md:col-span-4 text-sm text-[#6e6e73]">Venture Research & Market Intelligence AI</div>
+          <div class="md:col-span-2 text-xs uppercase tracking-[0.12em] text-[#86868b]">Google Labs Opal App</div>
+          <div class="md:col-span-1 text-sm text-[#1d1d1f] md:text-right flex items-center md:justify-end gap-1">
+            <span>2026</span>
+            <span class="opacity-40 group-hover:opacity-100 transition-opacity">→</span>
+          </div>
+        </a>
+
+        <a href="./work/adstudio-ai.html" data-category="opal" class="project-item work-row w-full text-left py-7 sm:py-9 px-2 sm:px-4 hairline-b grid grid-cols-1 md:grid-cols-12 gap-4 items-center group">
+          <div class="md:col-span-5 flex items-center gap-4">
+            <div class="w-16 h-10 rounded-lg overflow-hidden bg-[#f5f5f7] border border-black/5 shrink-0 hidden sm:block">
+              <img src="./images/adstudio-ai.jpg" alt="AdStudio AI" class="w-full h-full object-cover" />
+            </div>
+            <div>
+              <span class="text-[11px] text-[#86868b] tracking-widest block mb-0.5">07</span>
+              <span class="row-title text-2xl sm:text-3xl font-normal tracking-tight text-[#1d1d1f] inline-block">AdStudio AI</span>
+            </div>
+          </div>
+          <div class="md:col-span-4 text-sm text-[#6e6e73]">Generative Video & AI Influencer Pipeline</div>
+          <div class="md:col-span-2 text-xs uppercase tracking-[0.12em] text-[#86868b]">Google Labs Opal App</div>
+          <div class="md:col-span-1 text-sm text-[#1d1d1f] md:text-right flex items-center md:justify-end gap-1">
+            <span>2026</span>
+            <span class="opacity-40 group-hover:opacity-100 transition-opacity">→</span>
+          </div>
+        </a>
+    </div>
+  </main>
+
+  <footer class="bg-[#1c1d20] text-white">
+    <div class="max-w-[1280px] mx-auto px-5 sm:px-10 py-10 flex flex-col sm:flex-row items-start sm:items-end justify-between gap-6 text-xs">
+      <div>
+        <p class="uppercase tracking-[0.14em] text-white/40 mb-1.5">Version</p>
+        <p class="text-white/90">2026 © Edition</p>
+      </div>
+      <div>
+        <p class="uppercase tracking-[0.14em] text-white/40 mb-1.5">Creator</p>
+        <p class="text-white/90">Ansh · Saharsa, Bihar, India</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const buttons = document.querySelectorAll(".filter-btn");
+    const items = document.querySelectorAll(".project-item");
+    buttons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        const f = btn.getAttribute("data-filter");
+        buttons.forEach(b => {
+          b.className = "filter-btn px-5 py-2.5 rounded-full text-sm bg-white border border-black/10 text-[#6e6e73] hover:text-[#1d1d1f]";
+        });
+        btn.className = "filter-btn px-5 py-2.5 rounded-full text-sm bg-[#1d1d1f] text-white font-medium";
+        items.forEach(el => {
+          const cat = el.getAttribute("data-category");
+          el.style.display = (f === "all" || cat === f) ? "" : "none";
+        });
+      });
+    });
+  </script>
+</body>
+</html>

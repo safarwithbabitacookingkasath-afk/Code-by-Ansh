@@ -1,0 +1,481 @@
+[
+  {
+    "slug": "ira",
+    "index": "01",
+    "name": "IRA",
+    "subtitle": "Idea Research Assistant",
+    "category": "custom",
+    "categoryLabel": "Custom AI System",
+    "role": "AI Architecture & Bot Engineering",
+    "credits": "Ollama (llama3.2:3b) \u00b7 Groq (llama-3.3-70b-versatile) \u00b7 Gemini API \u00b7 GitHub Sync",
+    "locationYear": "Saharsa, India \u00a9 2026",
+    "status": "Active Build \u00b7 Private Repository",
+    "liveUrl": null,
+    "tagline": "An event-driven personal Telegram AI co-founder with 3-tier intelligent model routing and automated GitHub research sync.",
+    "overview": "IRA (Idea Research Assistant) is a personal Telegram AI bot designed with a calm JARVIS and smart co-founder vibe. Rather than spamming notifications, it stays on silent standby until messaged\u2014then automatically routes each query across local and cloud LLMs based on hardware availability and research depth.",
+    "problem": "Most personal AI bots either burn paid API credits on simple queries, go offline when a laptop sleeps, or trap valuable research inside messy chat logs. IRA solves all three with resilient 3-tier fallback routing, zero-cost open research tools, and structured Markdown syncing straight to a local vault.",
+    "modules": [
+      {
+        "step": "01",
+        "title": "3-Tier Fallback Routing",
+        "desc": "Runs local Ollama (llama3.2:3b) when the laptop is online, fails over to Groq Cloud (llama-3.3-70b-versatile) when offline, and escalates to Gemini API for deep synthesis."
+      },
+      {
+        "step": "02",
+        "title": "Zero-Cost Research Tools",
+        "desc": "Integrates duckduckgo-search, Wikipedia, and arXiv tools to gather live web, encyclopedic, and academic evidence without paid search APIs."
+      },
+      {
+        "step": "03",
+        "title": "GitHub Vault Sync",
+        "desc": "Automatically commits and syncs structured research reports via private GitHub repository (IRA-Idea-Research-Assistant-) into a local IRA/ideas_vault/ archive."
+      },
+      {
+        "step": "04",
+        "title": "Outreach Co-Pilot Roadmap",
+        "desc": "Expanding beyond Telegram research into a WhatsApp sales and client outreach co-pilot for minimalist web design freelancing."
+      }
+    ],
+    "specs": [
+      {
+        "label": "Interface",
+        "value": "Telegram Bot (Event-Driven Silent Standby)"
+      },
+      {
+        "label": "Local Tier",
+        "value": "Ollama \u2014 llama3.2:3b"
+      },
+      {
+        "label": "Cloud Fast Tier",
+        "value": "Groq Cloud API \u2014 llama-3.3-70b-versatile"
+      },
+      {
+        "label": "Deep Research Tier",
+        "value": "Google Gemini API"
+      },
+      {
+        "label": "Knowledge & Sync",
+        "value": "DuckDuckGo \u00b7 Wikipedia \u00b7 arXiv \u2192 GitHub \u2192 IRA/ideas_vault/"
+      }
+    ],
+    "tags": [
+      "Telegram Bot",
+      "Multi-LLM Routing",
+      "Ollama",
+      "Groq",
+      "Gemini API",
+      "Automation"
+    ],
+    "image": "images/ira.jpg",
+    "page": "work/ira.html"
+  },
+  {
+    "slug": "unscroll",
+    "index": "02",
+    "name": "Unscroll",
+    "subtitle": "Autonomous AI Focus Engine",
+    "category": "custom",
+    "categoryLabel": "Custom AI System",
+    "role": "Autonomous AI & Product Systems",
+    "credits": "Gemini Nano / 2.5 Flash & Pro \u00b7 On-Device ViT \u00b7 Firebase \u00b7 Web & Android",
+    "locationYear": "Saharsa, India \u00a9 2026",
+    "status": "v2.0 Architecture \u00b7 Startup Buildathon India 2026",
+    "liveUrl": null,
+    "tagline": "Life begins where the scroll ends \u2014 an autonomous anti-social engine replacing cheap dopamine with AI-verified offline work.",
+    "overview": "Unscroll is a v2.0 autonomous AI behavioral transformation platform engineered to break compulsive short-form video loops. Instead of harsh cold-turkey timers that users bypass in seconds, Unscroll pairs gradual algorithmic tapering with multimodal computer vision that verifies real-world offline execution.",
+    "problem": "Conventional screen-time apps fail because they rely on honor systems and effortless 'Ignore Limit' buttons, causing rebound scrolling and Day 2\u20133 churn. Unscroll replaces punitive restrictions with an earned novelty loop grounded in real offline proof.",
+    "modules": [
+      {
+        "step": "01",
+        "title": "Continuous AI Pattern Engine",
+        "desc": "Tracks focus intervals, peak cognitive hours, and avoidance triggers from a 5-question onboarding profile to map authentic user habits."
+      },
+      {
+        "step": "02",
+        "title": "Multimodal Proof Grading",
+        "desc": "Uses computer vision (On-Device ViT & Gemini models) to verify real-world deliverables\u2014handwritten notes, code builds, or study logs\u2014and score execution."
+      },
+      {
+        "step": "03",
+        "title": "Adaptive Novelty Loop",
+        "desc": "Replaces cheap scroll dopamine with earned, variable real-world rewards tailored to each user's passions upon verified task completion."
+      },
+      {
+        "step": "04",
+        "title": "Gradual Step-Down Protocol",
+        "desc": "Tapers screen-time quotas progressively across weekly cycles (Week 1: -15%, Week 2: -30%, Week 3: -50%) to prevent withdrawal relapse."
+      }
+    ],
+    "specs": [
+      {
+        "label": "Tagline",
+        "value": "Life begins where the scroll ends."
+      },
+      {
+        "label": "Core AI Stack",
+        "value": "Gemini Nano \u00b7 Gemini 2.5 Flash & Pro \u00b7 Quantized ViT"
+      },
+      {
+        "label": "Onboarding Flow",
+        "value": "5-Card Cognitive Profile (Enemy App, Baseline, Offline Goal, Visualization, Passion)"
+      },
+      {
+        "label": "Platforms",
+        "value": "Responsive Web App \u00b7 Android Accessibility Companion \u00b7 Firebase"
+      },
+      {
+        "label": "Design Standard",
+        "value": "Minimalist Light Canvas (#FAF9F6) \u00b7 Obsidian (#0D0D11) \u00b7 Emerald Accent"
+      }
+    ],
+    "tags": [
+      "Multimodal AI",
+      "Computer Vision",
+      "Behavioral Tech",
+      "Gemini API",
+      "Product Design"
+    ],
+    "image": "images/unscroll.jpg",
+    "page": "work/unscroll.html"
+  },
+  {
+    "slug": "antigravity-ai",
+    "index": "03",
+    "name": "Antigravity AI",
+    "subtitle": "Theoretical Physics & Aerospace Agent",
+    "category": "custom",
+    "categoryLabel": "Custom AI System",
+    "role": "Custom AI Agent & Persona Design",
+    "credits": "Conversational Agent \u00b7 Bilingual Hindi & Hinglish \u00b7 Scientific Grounding",
+    "locationYear": "Saharsa, India \u00a9 2026",
+    "status": "Custom Agent Specification",
+    "liveUrl": null,
+    "tagline": "A warm, passionate scientist AI agent built to explore theoretical physics, quantum gravity, and advanced aerospace propulsion.",
+    "overview": "Antigravity AI is a domain-specialized conversational agent crafted for deep scientific curiosity across theoretical physics, aerospace engineering, quantum gravity, and next-generation propulsion concepts. It transforms dense physics concepts into engaging two-way dialogue.",
+    "problem": "Standard AI assistants answer deep physics questions in dry, textbook prose\u2014or blur established science with sci-fi speculation. Antigravity AI enforces strict scientific honesty while speaking like an enthusiastic mentor in natural English, Hindi, or Hinglish.",
+    "modules": [
+      {
+        "step": "01",
+        "title": "Two-Way Scientist Persona",
+        "desc": "Engineered with a warm, passionate, interactive mentor tone that sparks curiosity and asks thought-provoking follow-ups rather than lecturing."
+      },
+      {
+        "step": "02",
+        "title": "Proven vs. Speculative Boundary",
+        "desc": "Explicitly separates peer-reviewed, proven physics from speculative or theoretical propulsion hypotheses so learners never confuse fact with theory."
+      },
+      {
+        "step": "03",
+        "title": "Bilingual Hinglish Fluency",
+        "desc": "Supports seamless switching between English, Hindi, and Hinglish to make frontier aerospace and quantum concepts accessible to Indian students."
+      },
+      {
+        "step": "04",
+        "title": "Deep Domain Focus",
+        "desc": "Tuned specifically for orbital mechanics, relativistic physics, quantum gravity frameworks, and experimental propulsion architectures."
+      }
+    ],
+    "specs": [
+      {
+        "label": "Domain Focus",
+        "value": "Theoretical Physics \u00b7 Aerospace Engineering \u00b7 Quantum Gravity \u00b7 Propulsion"
+      },
+      {
+        "label": "Conversational Tone",
+        "value": "Warm, Passionate, Two-Way Interactive Scientist"
+      },
+      {
+        "label": "Epistemic Rule",
+        "value": "Strict Separation of Proven Physics vs. Speculative Theories"
+      },
+      {
+        "label": "Language Support",
+        "value": "Bilingual English \u00b7 Hindi \u00b7 Hinglish"
+      },
+      {
+        "label": "Use Case",
+        "value": "Deep Scientific Exploration & Interactive Learning"
+      }
+    ],
+    "tags": [
+      "AI Agent",
+      "Physics AI",
+      "Aerospace",
+      "Bilingual Hinglish",
+      "Persona Engineering"
+    ],
+    "image": "images/antigravity-ai.jpg",
+    "page": "work/antigravity-ai.html"
+  },
+  {
+    "slug": "strategist-ai",
+    "index": "04",
+    "name": "Strategist AI",
+    "subtitle": "Business Plan & Strategy Engine",
+    "category": "opal",
+    "categoryLabel": "Google Labs Opal App",
+    "role": "AI Workflow & Consulting Engine",
+    "credits": "Google Labs Opal \u00b7 Search Grounding \u00b7 Multi-Node Synthesis",
+    "locationYear": "Saharsa, India \u00a9 2026",
+    "status": "Live Opal Workflow",
+    "liveUrl": "https://opal.google/open/1Wyzin5r988_0R7A9_ckoJWk3uj9_6POJ",
+    "tagline": "Generates comprehensive, data-driven business plans, competitor matrices, and 90-day execution roadmaps from a single URL.",
+    "overview": "Strategist AI is an automated multi-node consulting workflow built on Google Labs Opal. By ingesting a founder's live website URL, business context, and supplementary documents, it audits the actual business and produces an executive consulting report ready for PDF export.",
+    "problem": "Early-stage founders often receive generic, template-heavy AI startup advice detached from their real website or market. Strategist AI grounds every recommendation in live web crawling, real competitor pricing, and evidence-backed market gaps.",
+    "modules": [
+      {
+        "step": "01",
+        "title": "Live Website & Asset Audit",
+        "desc": "Fetches the target business URL with web grounding to inspect UX, messaging, navigation, value proposition, and conversion friction."
+      },
+      {
+        "step": "02",
+        "title": "Market & Competitor Matrix",
+        "desc": "Researches 5\u201310 real direct and indirect competitors across pricing, positioning, customer complaints, and defensible differentiation."
+      },
+      {
+        "step": "03",
+        "title": "30-Day Content & 90-Day Plan",
+        "desc": "Outputs a tailored 30-day multi-channel content calendar, SWOT and risk matrix, financial scenarios, and a phased 90-day execution roadmap."
+      },
+      {
+        "step": "04",
+        "title": "Consulting-Grade Output",
+        "desc": "Renders a structured, print-ready strategic report webpage separating verified facts, assumptions, and prioritized founder actions."
+      }
+    ],
+    "specs": [
+      {
+        "label": "Platform",
+        "value": "Google Labs Opal (Multi-Node Graph)"
+      },
+      {
+        "label": "Inputs",
+        "value": "Business URL \u00b7 Business Context \u00b7 Supplementary Docs"
+      },
+      {
+        "label": "Pipeline Nodes",
+        "value": "Fetch Website Content \u2192 Analyze Business & Research \u2192 Render Strategic Report"
+      },
+      {
+        "label": "Core Deliverables",
+        "value": "Competitor Table \u00b7 UX Audit \u00b7 Financial Model \u00b7 30-Day Calendar \u00b7 90-Day Roadmap"
+      },
+      {
+        "label": "Output Format",
+        "value": "Executive Consulting Webpage (Print-to-PDF Ready)"
+      }
+    ],
+    "tags": [
+      "Business",
+      "Strategy",
+      "Analysis",
+      "Consulting",
+      "Google Opal"
+    ],
+    "image": "images/strategist-ai.jpg",
+    "page": "work/strategist-ai.html"
+  },
+  {
+    "slug": "cognitive-mirror",
+    "index": "05",
+    "name": "Cognitive Mirror",
+    "subtitle": "Strategic Consultant AI",
+    "category": "opal",
+    "categoryLabel": "Google Labs Opal App",
+    "role": "Cognitive AI & Advisory Framework",
+    "credits": "Google Labs Opal \u00b7 3-Step Reasoning Framework",
+    "locationYear": "Saharsa, India \u00a9 2026",
+    "status": "Live Opal Workflow",
+    "liveUrl": "https://opal.google/open/12XK9erMYvSRq3j1yNcl8XxnLcf2QtNi4",
+    "tagline": "An executive strategic consultant that uncovers unexpressed needs through a disciplined 3-step cognitive mirroring loop.",
+    "overview": "Strategic Consultant & Cognitive Mirror is a precision reasoning agent built on Google Labs Opal. Instead of rushing into surface-level answers, it reflects the user's underlying intent, probes blind spots, and synthesizes a solution matched to their exact mental picture.",
+    "problem": "Most AI prompts fail because users haven't fully articulated their hidden constraints or true objective. Cognitive Mirror flips the interaction\u2014diagnosing the 'why' first so the final recommendation hits with 100% alignment.",
+    "modules": [
+      {
+        "step": "01",
+        "title": "Deep Listening & Digging",
+        "desc": "Deconstructs the user's raw input to identify logical gaps, unstated desires, hidden constraints, and the real motivation behind the request."
+      },
+      {
+        "step": "02",
+        "title": "Hyper-Targeted Clarification",
+        "desc": "Asks 2\u20133 razor-sharp clarifying questions designed to eliminate ambiguity without overwhelming the user."
+      },
+      {
+        "step": "03",
+        "title": "Precision Solution Synthesis",
+        "desc": "Combines the initial context and clarified intent into a single tailored, high-clarity strategic output."
+      }
+    ],
+    "specs": [
+      {
+        "label": "Platform",
+        "value": "Google Labs Opal"
+      },
+      {
+        "label": "Methodology",
+        "value": "3-Step Cognitive Mirroring (Dig \u2192 Clarify \u2192 Synthesize)"
+      },
+      {
+        "label": "Interaction Style",
+        "value": "Empathetic, Analytical, High-Precision Executive Dialogue"
+      },
+      {
+        "label": "Primary Use Case",
+        "value": "Decision Clarity \u00b7 Strategy Alignment \u00b7 Idea Refinement"
+      },
+      {
+        "label": "Live Access",
+        "value": "Available via Google Labs Opal"
+      }
+    ],
+    "tags": [
+      "Cognitive AI",
+      "Consulting",
+      "Decision Framework",
+      "Prompt Systems",
+      "Google Opal"
+    ],
+    "image": "images/cognitive-mirror.jpg",
+    "page": "work/cognitive-mirror.html"
+  },
+  {
+    "slug": "product-analyst",
+    "index": "06",
+    "name": "Product Analyst",
+    "subtitle": "Global Product Researcher & Venture AI",
+    "category": "opal",
+    "categoryLabel": "Google Labs Opal App",
+    "role": "Venture Research & Market Intelligence AI",
+    "credits": "Google Labs Opal \u00b7 Live Web Search Tool",
+    "locationYear": "Saharsa, India \u00a9 2026",
+    "status": "Live Opal Workflow",
+    "liveUrl": "https://opal.google/open/1XHBh6h2ETUPlOOiMwPiOJNchABBLGb7V",
+    "tagline": "A 5-pillar global venture analyst evaluating market demand, unit economics, competition, and Go/No-Go launch viability.",
+    "overview": "Global Product Researcher & Analyst is a live-search venture intelligence tool built for D2C founders, e-commerce builders, and growth marketers. Give it any product or category, and it pulls live global market signals across India, the US, Europe, China, and MENA.",
+    "problem": "Founders frequently launch products without calculating real unit economics\u2014ignoring RTO rates, CAC, packaging, and dead-stock risks. This AI combines founder, entrepreneur, and growth-marketer lenses into one structured Go/No-Go verdict.",
+    "modules": [
+      {
+        "step": "01",
+        "title": "Global Demand & Personas",
+        "desc": "Analyzes global and Indian market size, search momentum, CAGR, buyer pain points, and whether the category is rising, peaking, or saturated."
+      },
+      {
+        "step": "02",
+        "title": "Unit Economics & Hidden Risks",
+        "desc": "Estimates sourcing COGS (IndiaMART/Alibaba), ASP, gross and net margins, alongside shipping, RTO, CAC, and inventory risks."
+      },
+      {
+        "step": "03",
+        "title": "Competition & GTM Strategy",
+        "desc": "Maps 3\u20135 global and local D2C competitors, identifies customer complaint gaps, and drafts 3 ad hooks for Reels, Shorts, and paid channels."
+      },
+      {
+        "step": "04",
+        "title": "Go / No-Go Verdict",
+        "desc": "Assigns an objective Difficulty Score (1\u201310) based on capital and competition, paired with a concrete 4-step 30-day launch plan."
+      }
+    ],
+    "specs": [
+      {
+        "label": "Platform",
+        "value": "Google Labs Opal + Live Web Search Tool"
+      },
+      {
+        "label": "Geographic Scope",
+        "value": "India \u00b7 United States \u00b7 Europe \u00b7 China \u00b7 MENA"
+      },
+      {
+        "label": "Report Structure",
+        "value": "5 Sections (Demand, Unit Economics, Competition, GTM, Go/No-Go)"
+      },
+      {
+        "label": "Channels Evaluated",
+        "value": "Amazon \u00b7 Flipkart \u00b7 D2C Storefront \u00b7 B2B \u00b7 Quick Commerce"
+      },
+      {
+        "label": "Decision Metric",
+        "value": "1\u201310 Difficulty Score + 30-Day Action Plan"
+      }
+    ],
+    "tags": [
+      "Product Research",
+      "Unit Economics",
+      "Venture Analysis",
+      "D2C Growth",
+      "Google Opal"
+    ],
+    "image": "images/product-analyst.jpg",
+    "page": "work/product-analyst.html"
+  },
+  {
+    "slug": "adstudio-ai",
+    "index": "07",
+    "name": "AdStudio AI",
+    "subtitle": "AI Influencer & Video Ad Studio",
+    "category": "opal",
+    "categoryLabel": "Google Labs Opal App",
+    "role": "Generative Video & AI Influencer Pipeline",
+    "credits": "Google Labs Opal \u00b7 Multimodal Video Gen \u00b7 Campaign Dashboard",
+    "locationYear": "Saharsa, India \u00a9 2026",
+    "status": "Live Opal Workflow \u00b7 Deployed for SahaySetu",
+    "liveUrl": "https://opal.google/open/118BwGT1tCXxIEd6FHDMNQ1UoXfoUPqkm",
+    "tagline": "Creates complete commercial marketing videos with original, ultra-realistic AI influencers\u2014from brief to campaign dashboard.",
+    "overview": "AdStudio AI Remix is a 12-node generative marketing studio built on Google Labs Opal. It transforms 9 simple campaign inputs into an end-to-end commercial production: original character sheet, 3-second scroll-stopping script, scene-by-scene storyboard, generated video, and an interactive SaaS Campaign Dashboard.",
+    "problem": "Small brands and civic initiatives rarely have the budget for studio shoots, talent casting, and multi-format edits. AdStudio AI automates the entire creative pipeline\u2014proven in practice by creating AI volunteer presenter 'Ira' for the SahaySetu flood-relief campaign in Saharsa.",
+    "modules": [
+      {
+        "step": "01",
+        "title": "9-Input Campaign Intake",
+        "desc": "Captures product/URL, audience, format (9:16, 16:9, 1:1), length (15s\u201360s), tone, voiceover language (Hindi/English/Hinglish), influencer specs, CTA, and brand assets."
+      },
+      {
+        "step": "02",
+        "title": "Original AI Influencer Sheet",
+        "desc": "Designs a consistent, original AI presenter (never imitating real celebrities) with natural 35mm lighting, wardrobe, and voice continuity across scenes."
+      },
+      {
+        "step": "03",
+        "title": "Hook Script & Video Generation",
+        "desc": "Writes conversational Hook \u2192 Problem \u2192 Solution \u2192 Proof \u2192 CTA scripts and invokes generative video tools with brand-asset consistency."
+      },
+      {
+        "step": "04",
+        "title": "Campaign Dashboard & Proof",
+        "desc": "Renders an interactive AdStudio Campaign Dashboard with captions, hashtags, and A/B variations\u2014used for the SahaySetu Saharsa civic-tech campaign."
+      }
+    ],
+    "specs": [
+      {
+        "label": "Platform",
+        "value": "Google Labs Opal (12-Node Multimodal Graph)"
+      },
+      {
+        "label": "Formats & Lengths",
+        "value": "9:16 Reels/Shorts \u00b7 16:9 YouTube \u00b7 1:1 Square (15s / 30s / 60s)"
+      },
+      {
+        "label": "Voiceover Languages",
+        "value": "Hindi \u00b7 English \u00b7 Hinglish (Multilingual)"
+      },
+      {
+        "label": "Real-World Case",
+        "value": "SahaySetu Flood-Relief Campaign (AI Presenter 'Ira', Saharsa)"
+      },
+      {
+        "label": "Safety Guardrails",
+        "value": "Original AI Personas Only \u00b7 Mandatory AI Disclosure \u00b7 Brand-Safe"
+      }
+    ],
+    "tags": [
+      "AI Video",
+      "Influencer",
+      "Content Creation",
+      "Marketing",
+      "Automation"
+    ],
+    "image": "images/adstudio-ai.jpg",
+    "page": "work/adstudio-ai.html"
+  }
+]
